@@ -12,7 +12,6 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                echo "Installing NodeJS / PHP dependencies..."
                 sh 'npm install || true'
                 sh 'composer install || true'
             }
@@ -20,26 +19,16 @@ pipeline {
 
         stage('Build Application') {
             steps {
-                echo "Building NodeJS / PHP application..."
                 sh 'npm run build || true'
-                sh 'php build.php || true'
+                sh 'php src/php/build.php || true'
             }
         }
 
         stage('Test / Validate') {
             steps {
-                echo "Running basic tests..."
                 sh 'npm test || true'
             }
         }
     }
-
-    post {
-        success {
-            echo "Build SUCCESS"
-        }
-        failure {
-            echo "Build FAILED"
-        }
-    }
 }
+

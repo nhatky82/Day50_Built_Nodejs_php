@@ -1,0 +1,26 @@
+{
+  "name": "day50_build_nodejs_php",
+  "version": "1.0.0",
+  "description": "Minimal NodeJS + PHP project for Jenkins",
+  "main": "index.js",
+  "scripts": {
+    "build": "node src/index.js",
+    "start": "node src/index.js",
+    "test": "echo \"Running minimal tests\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhatky82/Day50_Built_Nodejs_php.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nhatky82/Day50_Built_Nodejs_php/issues"
+  },
+  "homepage": "https://github.com/nhatky82/Day50_Built_Nodejs_php#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
+
